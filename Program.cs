@@ -169,7 +169,3 @@ static async Task EnsureRolesExistAsync(IServiceProvider services)
         }
     }
 }
-
-public partial class Program
-{
-}

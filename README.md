@@ -2,7 +2,7 @@
 
 Dit repository bevat de backend API voor de persoonlijke portfolio-website, ontwikkeld in het kader van de cursus Web Programming Frameworks (WPFW).
 
-typ in terminal "dotnet run" om lokaal app te runnen
+Typ `dotnet run` in de terminal om de app lokaal met het HTTPS-profiel te starten. Gebruik `dotnet run --launch-profile http` als je bewust alleen HTTP wilt.
 
 ## 📌 Algemene Gegevens
 
@@ -94,7 +94,7 @@ Als een aparte frontend de cookie moet gebruiken, stel de exacte origin in (verv
 }
 ```
 
-Serveer de frontend via een lokale HTTP-server (niet met een `file://`-URL), bijvoorbeeld met VS Code Live Server op poort 5500. Open de site op `http://localhost:5500` of `http://127.0.0.1:5500`; deze ontwikkelorigins staan in `appsettings.Development.json`. Start de API met `dotnet run --launch-profile https` en vertrouw het lokale .NET-ontwikkelcertificaat als de browser daarom vraagt.
+Serveer de frontend via een lokale HTTP-server (niet met een `file://`-URL), bijvoorbeeld met VS Code Live Server op poort 5500. Open de site op `http://localhost:5500` of `http://127.0.0.1:5500`; deze ontwikkelorigins staan in `appsettings.Development.json`. Start de API met `dotnet run`; het HTTPS-profiel staat bovenaan in `Properties/launchSettings.json` en wordt daardoor standaard gebruikt. Vertrouw het lokale .NET-ontwikkelcertificaat als de browser daarom vraagt.
 
 De frontend moet cookies meesturen, bijvoorbeeld met `credentials: "include"`. De API gebruikt hiervoor een beveiligde cross-origin-cookie; gebruik HTTPS in productie en nooit een wildcard-CORS-origin bij cookie-authenticatie.
 

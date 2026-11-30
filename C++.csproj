@@ -5,6 +5,7 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>Portfoliosite_Backend</RootNamespace>
+    <DefaultItemExcludes>$(DefaultItemExcludes);PortfolioSite.Tests/**</DefaultItemExcludes>
   </PropertyGroup>
 
   <ItemGroup>
